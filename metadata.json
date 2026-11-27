@@ -1,0 +1,6 @@
+{
+  "name": "RevenueOps Command Center",
+  "description": "AI-Powered Customer Growth Intelligence & Revenue Opportunity Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
